@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" fill="none">
+  <rect width="960" height="460" rx="20" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="40" y="48" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#18181B">Resume Studio — Live ATS Builder &amp; Ethical Tailoring</text>
+  <rect x="800" y="24" width="120" height="34" rx="10" fill="#4F46E5"/>
+  <text x="826" y="46" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Export PDF</text>
+
+  <rect x="40" y="76" width="424" height="350" rx="14" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="60" y="106" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#18181B">Structured Section Editor (Autosaved ✓)</text>
+  <rect x="60" y="124" width="384" height="62" rx="8" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="74" y="146" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#52525B">Professional Summary</text>
+  <text x="74" y="168" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">Final-year UT Austin CS student shipping TypeScript &amp; Postgres...</text>
+
+  <rect x="60" y="200" width="384" height="54" rx="8" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="74" y="220" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#52525B">Verified Skills (Zero Fabricated Claims)</text>
+  <text x="74" y="240" font-family="system-ui, sans-serif" font-size="11" fill="#4F46E5">TypeScript • React • Next.js • Node.js • PostgreSQL • Git</text>
+
+  <rect x="60" y="268" width="384" height="136" rx="8" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="74" y="290" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#52525B">Experience &amp; Quantified Bullets</text>
+  <text x="74" y="314" font-family="system-ui, sans-serif" font-size="11" fill="#27272A">Software Engineering Intern — CampusLab</text>
+  <text x="74" y="336" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">• Built reservation dashboard serving 1,400+ students (-42% conflicts)</text>
+  <text x="74" y="358" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">• Engineered RBAC REST APIs in Node.js and SQL</text>
+
+  <rect x="488" y="76" width="432" height="350" rx="14" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="518" y="114" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#09090B">Alex Rivera</text>
+  <text x="518" y="132" font-family="system-ui, sans-serif" font-size="10" fill="#52525B">Austin, TX • alex.rivera@careerx.dev • github.com/alex-rivera-dev</text>
+  <line x1="518" y1="142" x2="890" y2="142" stroke="#18181B"/>
+  <text x="518" y="164" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#18181B">SUMMARY</text>
+  <text x="518" y="182" font-family="system-ui, sans-serif" font-size="10" fill="#3F3F46">Final-year CS student with hands-on internship experience building</text>
+  <text x="518" y="196" font-family="system-ui, sans-serif" font-size="10" fill="#3F3F46">full-stack TypeScript, React, and PostgreSQL web applications.</text>
+  <text x="518" y="224" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#18181B">TECHNICAL SKILLS</text>
+  <text x="518" y="242" font-family="system-ui, sans-serif" font-size="10" fill="#3F3F46">TypeScript • React • Next.js • Node.js • Python • SQL • Git</text>
+  <text x="518" y="270" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#18181B">EXPERIENCE</text>
+  <text x="518" y="288" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#18181B">Software Engineering Intern — CampusLab (May 2025 – Aug 2025)</text>
+  <text x="526" y="306" font-family="system-ui, sans-serif" font-size="10" fill="#3F3F46">• Built equipment reservation dashboard for 1,400+ students.</text>
+  <text x="526" y="322" font-family="system-ui, sans-serif" font-size="10" fill="#3F3F46">• Implemented Node.js &amp; SQL RBAC REST APIs.</text>
+  <text x="518" y="352" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#18181B">EDUCATION</text>
+  <text x="518" y="370" font-family="system-ui, sans-serif" font-size="10" fill="#3F3F46">UT Austin — B.S. in Computer Science (GPA: 3.82 / 4.0) • 2026</text>
+</svg>

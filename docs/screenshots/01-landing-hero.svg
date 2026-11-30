@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <rect width="960" height="520" rx="20" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="0" y="0" width="960" height="52" rx="20" fill="#FFFFFF"/>
+  <line x1="0" y1="52" x2="960" y2="52" stroke="#E4E4E7"/>
+  <rect x="36" y="14" width="24" height="24" rx="6" fill="#18181B"/>
+  <text x="41" y="30" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#FFF">CX</text>
+  <text x="68" y="31" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#18181B">Career X</text>
+  <rect x="832" y="14" width="92" height="26" rx="8" fill="#18181B"/>
+  <text x="850" y="31" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFF">Get started</text>
+
+  <rect x="330" y="84" width="300" height="24" rx="12" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="355" y="100" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#4338CA">AI Career Intelligence • Students &amp; Graduates</text>
+
+  <text x="480" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#09090B">Build a career that moves you forward.</text>
+  <text x="480" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#52525B">Discover your strengths, find the right opportunities, and build your personalized career roadmap with AI.</text>
+
+  <rect x="334" y="204" width="142" height="36" rx="10" fill="#18181B"/>
+  <text x="358" y="226" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Start your journey →</text>
+  <rect x="488" y="204" width="138" height="36" rx="10" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="514" y="226" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#27272A">Explore careers</text>
+
+  <rect x="90" y="266" width="780" height="222" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <line x1="90" y1="302" x2="870" y2="302" stroke="#F4F4F5"/>
+  <circle cx="112" cy="284" r="4" fill="#D4D4D8"/>
+  <circle cx="124" cy="284" r="4" fill="#D4D4D8"/>
+  <circle cx="136" cy="284" r="4" fill="#D4D4D8"/>
+  <text x="154" y="288" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">careerx.app/dashboard</text>
+
+  <rect x="118" y="324" width="232" height="140" rx="12" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="136" y="350" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">Career Readiness Score</text>
+  <text x="136" y="390" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#18181B">82</text>
+  <text x="180" y="388" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#059669">/ 100 • Strong</text>
+  <rect x="136" y="408" width="196" height="8" rx="4" fill="#E4E4E7"/>
+  <rect x="136" y="408" width="160" height="8" rx="4" fill="#10B981"/>
+  <text x="136" y="440" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">Target: Full-Stack Software Engineer</text>
+
+  <rect x="364" y="324" width="232" height="140" rx="12" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="382" y="350" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">Top Career Matches</text>
+  <text x="382" y="380" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#27272A">Full-Stack SWE</text>
+  <text x="536" y="380" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#4F46E5">88%</text>
+  <text x="382" y="408" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#27272A">Frontend Engineer</text>
+  <text x="536" y="408" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#4F46E5">84%</text>
+  <text x="382" y="436" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#27272A">Backend Systems</text>
+  <text x="536" y="436" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#4F46E5">76%</text>
+
+  <rect x="610" y="324" width="232" height="140" rx="12" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="628" y="350" font-family="system-ui, sans-serif" font-size="11" fill="#71717A">Pipeline &amp; Resume</text>
+  <text x="628" y="382" font-family="system-ui, sans-serif" font-size="12" fill="#52525B">ATS Readability: 88 / 100</text>
+  <text x="628" y="410" font-family="system-ui, sans-serif" font-size="12" fill="#52525B">Roadmap: 3 / 5 Milestones</text>
+  <text x="628" y="438" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#4F46E5">Interviews: 2 Scheduled</text>
+</svg>

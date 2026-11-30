@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <rect width="960" height="520" rx="20" fill="#09090B" stroke="#27272A" stroke-width="2"/>
+  <rect x="0" y="0" width="196" height="520" rx="20" fill="#111113"/>
+  <line x1="196" y1="0" x2="196" y2="520" stroke="#27272A"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#FFF">Career X</text>
+  <rect x="16" y="64" width="164" height="32" rx="8" fill="#FFFFFF"/>
+  <text x="32" y="84" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#09090B">Overview</text>
+  <text x="32" y="120" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">Career Explorer</text>
+  <text x="32" y="150" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">Skill Analysis</text>
+  <text x="32" y="180" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">My Roadmap</text>
+  <text x="32" y="210" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">Find Jobs</text>
+  <text x="32" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">Applications</text>
+  <text x="32" y="270" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">Resume Studio</text>
+  <text x="32" y="300" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">AI Mentor</text>
+
+  <text x="228" y="54" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#FAFAFA">Good morning, Alex</text>
+  <text x="228" y="76" font-family="system-ui, sans-serif" font-size="12" fill="#A1A1AA">Goal: Full-Stack Software Engineer • Real-time readiness &amp; pipeline</text>
+
+  <rect x="228" y="100" width="164" height="104" rx="14" fill="#111113" stroke="#27272A"/>
+  <text x="244" y="126" font-family="system-ui, sans-serif" font-size="11" fill="#A1A1AA">Readiness Score</text>
+  <text x="244" y="164" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#FAFAFA">81/100</text>
+  <rect x="244" y="180" width="132" height="6" rx="3" fill="#27272A"/>
+  <rect x="244" y="180" width="108" height="6" rx="3" fill="#10B981"/>
+
+  <rect x="406" y="100" width="164" height="104" rx="14" fill="#111113" stroke="#27272A"/>
+  <text x="422" y="126" font-family="system-ui, sans-serif" font-size="11" fill="#A1A1AA">Verified Skills</text>
+  <text x="422" y="164" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#FAFAFA">8</text>
+  <text x="450" y="164" font-family="system-ui, sans-serif" font-size="11" fill="#818CF8">95% Profile</text>
+
+  <rect x="584" y="100" width="164" height="104" rx="14" fill="#111113" stroke="#27272A"/>
+  <text x="600" y="126" font-family="system-ui, sans-serif" font-size="11" fill="#A1A1AA">Roadmap</text>
+  <text x="600" y="164" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#FAFAFA">40%</text>
+  <text x="664" y="164" font-family="system-ui, sans-serif" font-size="11" fill="#34D399">2/5 Done</text>
+
+  <rect x="762" y="100" width="164" height="104" rx="14" fill="#111113" stroke="#27272A"/>
+  <text x="778" y="126" font-family="system-ui, sans-serif" font-size="11" fill="#A1A1AA">Resume Score</text>
+  <text x="778" y="164" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#FAFAFA">81</text>
+  <text x="818" y="164" font-family="system-ui, sans-serif" font-size="11" fill="#FBBF24">ATS Ready</text>
+
+  <rect x="228" y="224" width="446" height="262" rx="14" fill="#111113" stroke="#27272A"/>
+  <text x="248" y="254" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#FAFAFA">Recommended Careers (Calculated Match)</text>
+  <rect x="248" y="274" width="406" height="54" rx="10" fill="#18181B" stroke="#27272A"/>
+  <text x="264" y="305" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Full-Stack Software Engineer</text>
+  <text x="576" y="305" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#34D399">86% Match</text>
+
+  <rect x="248" y="340" width="406" height="54" rx="10" fill="#18181B" stroke="#27272A"/>
+  <text x="264" y="371" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Frontend &amp; Design Engineer</text>
+  <text x="576" y="371" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#818CF8">82% Match</text>
+
+  <rect x="248" y="406" width="406" height="54" rx="10" fill="#18181B" stroke="#27272A"/>
+  <text x="264" y="437" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Backend Systems Engineer</text>
+  <text x="576" y="437" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#818CF8">74% Match</text>
+
+  <rect x="690" y="224" width="236" height="262" rx="14" fill="#111113" stroke="#27272A"/>
+  <text x="710" y="254" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#FAFAFA">Priority Skill Gaps</text>
+  <rect x="710" y="278" width="110" height="26" rx="13" fill="#422006"/>
+  <text x="726" y="295" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FBBF24">PostgreSQL</text>
+  <rect x="710" y="314" width="84" height="26" rx="13" fill="#422006"/>
+  <text x="728" y="331" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FBBF24">Docker</text>
+  <rect x="710" y="432" width="196" height="36" rx="10" fill="#FFFFFF"/>
+  <text x="738" y="454" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#09090B">Sync Gaps to Roadmap →</text>
+</svg>

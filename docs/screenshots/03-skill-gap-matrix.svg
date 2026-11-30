@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" fill="none">
+  <rect width="960" height="440" rx="20" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="40" y="50" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#18181B">Skills &amp; Personalized Gap Analysis — Full-Stack Software Engineer</text>
+  <rect x="710" y="26" width="210" height="34" rx="10" fill="#4F46E5"/>
+  <text x="732" y="48" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Add Missing Skills to Roadmap (2)</text>
+
+  <rect x="40" y="80" width="880" height="320" rx="16" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="68" y="116" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#27272A">Your Proficiency (Indigo) vs. Target Role Threshold (Zinc)</text>
+
+  <rect x="110" y="170" width="34" height="170" rx="6" fill="#4F46E5"/>
+  <rect x="148" y="174" width="34" height="166" rx="6" fill="#A1A1AA"/>
+  <text x="114" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#52525B">TypeScript</text>
+
+  <rect x="260" y="176" width="34" height="164" rx="6" fill="#4F46E5"/>
+  <rect x="298" y="174" width="34" height="166" rx="6" fill="#A1A1AA"/>
+  <text x="278" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#52525B">React</text>
+
+  <rect x="410" y="216" width="34" height="124" rx="6" fill="#4F46E5"/>
+  <rect x="448" y="184" width="34" height="156" rx="6" fill="#A1A1AA"/>
+  <text x="424" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#52525B">Node.js</text>
+
+  <rect x="560" y="256" width="34" height="84" rx="6" fill="#4F46E5"/>
+  <rect x="598" y="184" width="34" height="156" rx="6" fill="#A1A1AA"/>
+  <text x="564" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#52525B">PostgreSQL</text>
+
+  <rect x="710" y="328" width="34" height="12" rx="4" fill="#F43F5E"/>
+  <rect x="748" y="200" width="34" height="140" rx="6" fill="#A1A1AA"/>
+  <text x="726" y="362" font-family="system-ui, sans-serif" font-size="11" fill="#E11D48">Docker (Gap)</text>
+</svg>
